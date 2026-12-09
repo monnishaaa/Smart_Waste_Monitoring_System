@@ -158,7 +158,7 @@ The following section documents the main interfaces of the application.
 
 <img width="1365" height="678" alt="image" src="https://github.com/user-attachments/assets/5df50b39-1a04-4b63-9b2c-935230752489" />
 
-*Replace the image paths with screenshots captured from the actual application. Store the images in the repository's `screenshots` directory.*
+
 
 ## 6. Technology Stack
 
