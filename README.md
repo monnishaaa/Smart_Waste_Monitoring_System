@@ -273,8 +273,6 @@ The database maintains a relationship between household records and their corres
 
 ### Prerequisites
 
-Install the following before running the application:
-
 - Node.js
 - npm
 - MongoDB
@@ -290,44 +288,35 @@ cd <YOUR_PROJECT_DIRECTORY>
 
 ### Step 2: Install Dependencies
 
-Navigate to the frontend and backend directories and install their dependencies.
+Navigate to the frontend and backend directories separately and install the required dependencies:
 
 ```bash
 npm install
 ```
 
-Run this command separately in each application directory containing a `package.json` file.
+### Step 3: Start the Backend Server
 
-### Step 3: Configure Environment Variables
-
-Create a `.env` file in the backend directory.
-
-```env
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-```
-
-Replace the placeholder with your MongoDB connection string. Use the variable names expected by your backend configuration.
-
-### Step 4: Start the Backend Server
+Navigate to the backend directory and run:
 
 ```bash
 npm run dev
 ```
 
-The backend server runs on the configured port.
+The backend server starts on the configured port.
 
-### Step 5: Start the Frontend
+### Step 4: Start the Frontend
 
-Open a separate terminal, navigate to the frontend directory, and execute:
+Open a separate terminal, navigate to the frontend directory, and run:
 
 ```bash
 npm run dev
 ```
 
-Open the local development URL displayed by Vite in your browser.
+### Step 5: Access the Application
 
-*Note: Adjust the directory names and npm scripts according to the actual repository structure.*
+Open the local development URL displayed in the terminal to access the web application.
+
+*Note: Ensure MongoDB is available and the backend database connection is configured before starting the application.*
 
 ## 11. Deployment
 
