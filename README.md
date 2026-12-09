@@ -240,7 +240,6 @@ The backend is developed using Node.js and Express.js. It provides REST API endp
 |---|---|---|
 | GET | `/api/dashboard` | Retrieve dashboard information |
 
-*The endpoint list describes the application's API structure. Additional query parameters and response formats depend on the implemented backend controllers.*
 
 ## 9. Database Design
 
@@ -288,8 +287,8 @@ The database maintains a relationship between household records and their corres
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd <YOUR_PROJECT_DIRECTORY>
+git clone https://github.com/monnishaaa/Smart_Waste_Monitoring_System.git
+cd Smart_Waste_Monitoring_System
 ```
 
 ### Step 2: Install Dependencies
@@ -322,7 +321,7 @@ npm run dev
 
 Open the local development URL displayed in the terminal to access the web application.
 
-*Note: Ensure MongoDB is available and the backend database connection is configured before starting the application.*
+
 
 ## 11. Deployment
 
@@ -336,9 +335,6 @@ The application uses separate hosting services for its frontend and backend.
 
 **Live Application:** [Smart Waste Monitoring System](https://smart-waste-monitoring-system.vercel.app/)
 
-**Backend Service:** [SWMS Backend API](https://smart-waste-monitoring-system.onrender.com/)
-
-*Ensure the frontend deployment URL is correct and publicly accessible before publishing this README.*
 
 ## 12. Key Features and Technical Highlights
 
