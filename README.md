@@ -124,33 +124,39 @@ The following section documents the main interfaces of the application.
 
 **Admin Dashboard**
 
-![Admin Dashboard](screenshots/admin-dashboard.png)
+<img width="1365" height="634" alt="image" src="https://github.com/user-attachments/assets/1da578fe-4f3e-4def-9fee-631f257be603" />
+
 
 **Household Management**
 
-![Household Management](screenshots/household-management.png)
+<img width="1362" height="635" alt="image" src="https://github.com/user-attachments/assets/3bab68d8-d11f-43fb-9b98-04902ed2b29b" />
+
+
 
 **Household QR Code**
 
-![Household QR Code](screenshots/household-qr.png)
+<img width="1365" height="635" alt="image" src="https://github.com/user-attachments/assets/a7ea6eaf-eacc-4530-a6b8-461a3b70607d" />
+
+
 
 ### Municipal Officer Portal
 
 **Officer Dashboard**
 
-![Officer Dashboard](screenshots/officer-dashboard.png)
+<img width="1365" height="722" alt="image" src="https://github.com/user-attachments/assets/033dfc4b-eea3-4238-bc51-d721a6afea1d" />
 
 **Household Management**
 
-![Officer Household Management](screenshots/officer-households.png)
+<img width="1365" height="681" alt="image" src="https://github.com/user-attachments/assets/3ef8cd35-48dd-42ee-8355-9cc7b28d4925" />
 
 **Waste Collection Management**
 
-![Waste Collection Management](screenshots/waste-collection.png)
+<img width="1365" height="677" alt="image" src="https://github.com/user-attachments/assets/2d659664-182b-4edc-92bd-24f76a42e771" />
+
 
 **QR Code Scanner**
 
-![QR Code Scanner](screenshots/qr-scanner.png)
+<img width="1365" height="678" alt="image" src="https://github.com/user-attachments/assets/5df50b39-1a04-4b63-9b2c-935230752489" />
 
 *Replace the image paths with screenshots captured from the actual application. Store the images in the repository's `screenshots` directory.*
 
