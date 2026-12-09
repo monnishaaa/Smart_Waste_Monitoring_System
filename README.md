@@ -1,4 +1,4 @@
-#                   Smart Waste Monitoring System – Web Application
+# Smart Waste Monitoring System – Web Application
 
 <p align="center">
   <strong>A Digital Platform for Household Management and Municipal Waste Collection Monitoring</strong>
